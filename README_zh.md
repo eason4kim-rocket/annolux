@@ -14,6 +14,8 @@
 [![MCP Protocol](https://img.shields.io/badge/MCP-2025--12--11-000000?style=flat-square&logo=anthropic)](https://modelcontextprotocol.io/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg?style=flat-square)](LICENSE)
 [![Free Tier](https://img.shields.io/badge/免费额度-1%2C000_点数-brightgreen?style=flat-square)](https://annolux.com/zh/)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-eason4kim-rocket-annolux-179aa02b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-eason4kim-rocket-annolux-179aa02b)
+
 
 [🌐 官方网站](https://annolux.com/zh/) • [📖 API 文档](https://annolux.com/zh/docs) • [⚡ MCP 快速上手](#-mcp-客户端集成) • [📊 冻结基准测试](#-搜索质量与冻结盲测基准) • [📁 实战案例](examples/) • [English README](README.md)
 
